@@ -13,13 +13,10 @@
 //! Contributions are very much welcome!
 //!
 //! # Usage
-//! ```toml
-//! [dependencies]
-//! textplots = "0.6"
-//! ```
+//! These examples use the version of `textplots` bundled with `nu_plugin_plot`.
 //!
 //! ```rust
-//! use textplots::{Chart, Plot, Shape};
+//! use nu_plugin_plot::color_plot::textplots::{Chart, Plot, Shape};
 //!
 //! println!("y = sin(x) / x");
 //!
@@ -36,7 +33,7 @@
 //! You can override the defaults calling `new`.
 //!
 //! ```rust
-//! use textplots::{Chart, Plot, Shape};
+//! use nu_plugin_plot::color_plot::textplots::{Chart, Plot, Shape};
 //!
 //! println!("y = cos(x), y = sin(x) / 2");
 //!
